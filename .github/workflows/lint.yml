@@ -49,7 +49,7 @@ jobs:
       run: bash .github/codex-agent/test_sandbox.sh
     - name: Test Codex review's tools and sandbox
       run: bash .github/pr-review/test_codex_sandbox.sh
-    - uses: langston-barrett/gha/.github/actions/install-linters@d0cdf249a9684185d96083c87d078679cd373b28
+    - uses: langston-barrett/gha/.github/actions/install-linters@f269bf530fe74793504ddc12ab30aad4064ffc3b
     - name: Install keep-sorted
       run: | # zizmor: ignore[github-env]
         set -euo pipefail
